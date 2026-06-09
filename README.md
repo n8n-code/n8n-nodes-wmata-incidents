@@ -55,7 +55,7 @@ That's it. No configuration files. No code. It just works.
 
 | Resource | Operations |
 |----------|------------|
-| Default | GET XML - Rail Incidents, GET JSON - Rail Incidents |
+| Default | Get xml  rail incidents, Get json  rail incidents |
 
 ---
 
